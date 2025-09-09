@@ -11,9 +11,28 @@
 
 ```csharp
 // 더하기
-int sum = 10 + 5; 
+int sum = 10 + 5;         // 결과: 15
 ```
-
+```csharp
+// 빼기
+int difference = 10 - 5;  // 결과: 5
+```
+```csharp
+// 곱하기
+int product = 10 * 5;     // 결과: 50
+```
+```csharp
+// 나누기 (정수/정수)
+int quotient = 10 / 3;    // 결과: 3
+```
+```csharp
+// 나누기 (실수)
+double div = 10 / 3.0;    // 결과: 3.333...
+```
+```csharp
+// 나머지
+int remainder = 10 % 3;   // 결과: 1
+```
 
 
 2. 대입 연산자
