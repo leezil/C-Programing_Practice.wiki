@@ -122,6 +122,17 @@ Console.WriteLine($"최종 a: {a}, 최종 b: {b}");
 | <=     | 작거나 같음   | a <= b  |
 | >=     | 크거나 같음   | a >= b  |
 
+```csharp
+int a = 5;
+int b = 10;
+
+Console.WriteLine(a == b);  // 같음: false
+Console.WriteLine(a != b);  // 다름: true
+Console.WriteLine(a < b);   // 작음: true
+Console.WriteLine(a > b);   // 큼: false
+Console.WriteLine(a <= b);  // 작거나 같음: true
+Console.WriteLine(a >= b);  // 크거나 같음: false
+```
 
 
 5. 논리 연산자
