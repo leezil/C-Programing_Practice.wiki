@@ -142,7 +142,19 @@ Console.WriteLine(a >= b);  // 크거나 같음: false
 | &&     | AND    | (a > 0) && (b < 5)         |
 | \|\|   | OR     | (a > 0) \|\| (b < 5)       |
 | !      | NOT    | !(a == b)                  |
+```csharp
+int a = 3;
+int b = 7;
 
+// AND 논리 연산자: 둘 다 참이어야 true
+bool andResult = (a > 0) && (b < 5);  // false (b < 5가 거짓)
+
+// OR 논리 연산자: 하나라도 참이면 true
+bool orResult = (a > 0) || (b < 5);   // true (a > 0이 참)
+
+// NOT 논리 연산자: 조건 반전
+bool notResult = !(a == b);            // true (a != b 이므로)
+```
 
 
 6. 비트 연산자
