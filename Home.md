@@ -10,7 +10,8 @@
 | %      | 나머지    | a % b   |
 
 ```csharp
-asdsd
+// 더하기
+int sum = 10 + 5; 
 ```
 
 
