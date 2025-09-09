@@ -81,6 +81,33 @@ Console.WriteLine(b); // 출력 결과: 2
 | ------ | -------------- | ------ |
 | ++     | 1 증가         | a++    |
 | --     | 1 감소         | a--    |
+```csharp
+int a = 3;
+int b = 2;
+
+// 후위 증가 연산자: 값 사용 후 1 증가
+int result1 = a++ + b;   
+// result1 = 3 + 2 = 5, a는 4가 됨
+
+// 전위 증가 연산자: 1 증가 후 값 사용
+int result2 = ++b + a;   
+// b는 3이 되고, result2 = 3 + 4 = 7
+
+// 후위 감소 연산자: 값 사용 후 1 감소
+int result3 = a-- - b;   
+// result3 = 4 - 3 = 1, a는 3이 됨
+
+// 전위 감소 연산자: 1 감소 후 값 사용
+int result4 = --b - a;   
+// b는 2가 되고, result4 = 2 - 3 = -1
+
+Console.WriteLine($"{result1}, {result2}, {result3}, {result4}");
+Console.WriteLine($"최종 a: {a}, 최종 b: {b}");
+
+// 출력 결과
+// 5, 7, 1, -1
+// 최종 a: 3, 최종 b: 2
+```
 
 
 
