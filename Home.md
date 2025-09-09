@@ -205,7 +205,20 @@ int resultRightShift = a >> 2; // 2진수: 0001, 결과: 1
 | ------ | --------------- | ---------------- |
 | ? :    | 삼항 연산자     | cond ? a : b     |
 | ??     | null 병합 연산자 | a ?? b           |
+```csharp
+// 삼항 연산자 ? :
+int number = 10;
+string result = (number % 2 == 0) ? "짝수" : "홀수";
+Console.WriteLine(result);  // 출력: 짝수
+// 조건식이 true일 때와 false일 때 반환할 값을 한 줄로 표현
 
+// null 병합 연산자 ??
+string name = null;
+string displayName = name ?? "이름 없음";
+Console.WriteLine(displayName);  // 출력: 이름 없음
+// 왼쪽 피연산자가 null일 때 오른쪽 값을 반환
+
+```
 
 
 
